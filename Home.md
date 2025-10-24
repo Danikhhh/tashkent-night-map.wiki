@@ -6,7 +6,7 @@ Before starting, I was familiar with the very basics of Python. I understood how
 
 During the process, I would occasionally turn to AI for the help, whether I needed to quickly find an appropriate function in a package or optimize their use. The development took place in PyCharm, where I downloaded matplotlib for plotting everything, osmnx for uploading the street network, numpy for working with coordinates and LineCollection from matplotlib.collections for the faster generation.
 
-```
+```python
 import osmnx as ox
 import matplotlib.pyplot as plt
 import numpy as np
