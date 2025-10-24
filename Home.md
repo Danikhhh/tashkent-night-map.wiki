@@ -96,7 +96,7 @@ In the same loop, I created the effect of night lights and very thin main lines 
                              joinstyle='round')
     ax.add_collection(lc_back)
 
-    # основная линия
+    # the main line
     lc_main = LineCollection(segments,
                              linewidths=lw_group * 1.0,
                              colors=yellow,
@@ -116,6 +116,7 @@ plt.tight_layout(pad=0)
 plt.savefig("tashkent_yellow_roads_minimal_linecollection.png", dpi=300, facecolor=fig.get_facecolor(),
             bbox_inches="tight", pad_inches=0)
 plt.show()
+
 ```
 
     After I created this map, I started looking for the ways in which it could serve me in the future. Unfortunately, air pollution has become such a terrible element of our everyday life that many services, such as IQAir, ranked our city as the most polluted one: we even surpassed New Delhi! I don't like this situation, though, as I have an allergy which has intensified over the last 
