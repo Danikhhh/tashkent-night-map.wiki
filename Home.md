@@ -117,8 +117,6 @@ plt.savefig("tashkent_yellow_roads_minimal_linecollection.png", dpi=300, facecol
             bbox_inches="tight", pad_inches=0)
 plt.show()
 
-```
-
     After I created this map, I started looking for the ways in which it could serve me in the future. Unfortunately, air pollution has become such a terrible element of our everyday life that many services, such as IQAir, ranked our city as the most polluted one: we even surpassed New Delhi! I don't like this situation, though, as I have an allergy which has intensified over the last 
 
 
